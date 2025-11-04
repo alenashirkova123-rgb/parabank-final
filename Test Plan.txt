@@ -1,0 +1,9 @@
+﻿Test Plan
+• Objective • Register a user and all input fields, validations, and confirmation processes function as expected.
+• Environment • Operating Systems: Windows 11, iOS
+Browsers: Google Chrome, Microsoft Edge, Safari
+• Types of Testing • Functional Testing; UI Testing; Negative Testing; Usability Testing; Exploratory Testing; Positive Testing; Static Testing.
+• Tools • Test Management: Jira
+Automation Tools: Postman (for API testing)
+Bug Tracking: Jira
+• Main Risks - Users may register with invalid data; Passwords may not be securely stored or transmitted; Email verification may fail or not send properly; Compatibility problems on different devices or browsers.

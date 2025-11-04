@@ -1,0 +1,17 @@
+﻿https://parabank.parasoft.com/parabank/services_proxy/bank/customers/14987/accounts
+
+
+{
+        "id": 18783,
+        "customerId": 14987,
+        "type": "CHECKING",
+        "balance": 425.50
+    },
+Positive Scenarios:
+1. Valid account ID → returns balance successfully.
+2. Another valid account → correct JSON response.
+
+
+Negative Scenarios:
+1. Invalid account ID → returns 404 Not Found.
+2. Missing authentication → returns 401 Unauthorized.
